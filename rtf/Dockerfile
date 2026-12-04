@@ -18,7 +18,7 @@ RUN apk upgrade --no-cache \
     git=2.54.1-r0 \
     pandoc-cli=3.10-r0 \
     py3-pip=26.1.2-r0 \
-    python3=3.14.10-r1 \
+    python3=3.14.10-r2 \
     unrtf=0.21.13-r0 \
     && apk cache --no-cache clean \
     && rm -rf /var/cache/apk/*
