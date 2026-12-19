@@ -1,6 +1,8 @@
 # Rich Text Format
 
-Multi-platform Docker container with utilities to process Rich Text Format files (`pandoc`, `unrtf`...).
+Multi-platform Docker image and GitHub Action with utilities to convert Rich Text Format files to text and other formats (`pandoc`, `unrtf`...).
+
+Use it as a [GitHub Action](#use-as-a-github-action) or as a [Docker image](https://hub.docker.com/r/leplusorg/rtf).
 
 [![Dockerfile](https://img.shields.io/badge/GitHub-Dockerfile-blue)](rtf/Dockerfile)
 [![Docker Build](https://github.com/leplusorg/docker-rtf/actions/workflows/docker-build-push.yml/badge.svg?branch=main)](https://github.com/leplusorg/docker-rtf/actions?query=workflow:"Docker"+branch:main)
