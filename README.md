@@ -73,7 +73,7 @@ jobs:
           # could read it from the mounted workspace.
           persist-credentials: false
       - name: Convert RTF to HTML
-        uses: leplusorg/docker-rtf@6855241054bd9920fae71c688fab5a5bcd302746 # v3.25.0
+        uses: leplusorg/docker-rtf@adec72ff9e6a4c487f7b901565993cc68dd69d80 # v2027.1.0
         with:
           args: pandoc -o output.html input.rtf
 ```
@@ -94,7 +94,7 @@ its output, enable it explicitly:
 
 ```yaml
 - name: Convert RTF to HTML
-  uses: leplusorg/docker-rtf@6855241054bd9920fae71c688fab5a5bcd302746 # v3.25.0
+  uses: leplusorg/docker-rtf@adec72ff9e6a4c487f7b901565993cc68dd69d80 # v2027.1.0
   with:
     network: default
     args: pandoc -o output.html input.rtf
@@ -125,13 +125,13 @@ SHA works the same way and is the safest option, since a SHA cannot be moved
 like a tag can. That is the form the examples above use:
 
 ```yaml
-- uses: leplusorg/docker-rtf@6855241054bd9920fae71c688fab5a5bcd302746 # v3.25.0
+- uses: leplusorg/docker-rtf@adec72ff9e6a4c487f7b901565993cc68dd69d80 # v2027.1.0
 ```
 
 Because the image version, the GitHub release and the Git tag are always the
 same value, pinning the action gives you a reproducible tool set without any
 extra configuration, and Dependabot or Renovate can update the pin (using the
-trailing `# v3.25.0` comment) with nothing else to keep in sync.
+trailing `# v2027.1.0` comment) with nothing else to keep in sync.
 
 Versions are calendar versions, `YYYY.M.PATCH`: the image is released every
 month with the package updates merged since the previous release, and the patch
